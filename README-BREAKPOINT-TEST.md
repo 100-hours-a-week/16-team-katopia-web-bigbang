@@ -145,6 +145,16 @@ for i in {1..100}; do
 done
 ```
 
+### EC2 배포 스크립트 전송
+
+먼저 로컬에서 EC2 배포 스크립트를 전송합니다:
+
+```bash
+# 로컬에서 실행
+scp -i ~/.ssh/community.pem scripts/ec2/deploy-spring.sh ec2-user@ktb-rian.com:/home/ec2-user/spring/deploy.sh
+scp -i ~/.ssh/community.pem scripts/ec2/deploy-nextjs.sh ec2-user@ktb-rian.com:/home/ec2-user/deploy-nextjs.sh
+```
+
 ### Spring Boot 배포
 
 ```bash
